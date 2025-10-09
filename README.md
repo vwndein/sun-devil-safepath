@@ -1,16 +1,50 @@
-# React + Vite
+# Sun Devil SafePath
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive web application to help ASU Tempe students navigate campus safely at night.
 
-Currently, two official plugins are available:
+## Features (Planned)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Interactive campus map with lighting information
+- Safety ratings for routes
+- Route planning with safety comparisons
+- Community reporting system
+- Emergency resources
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 18 + Vite
+- Tailwind CSS
+- Leaflet.js (maps)
+- Firebase (backend)
+- React Router (navigation)
 
-## Expanding the ESLint configuration
+## Development Timeline
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Start: October 8, 2025  
+Launch: December 23, 2025  
+Duration: 11 weeks (2 hours/day)
+
+## Setup Instructions
+
+### Prerequisites
+
+- Node.js 18+ installed
+- npm or yarn
+- Firebase account
+
+### Installation
+
+```bash
+# Clone repository
+git clone https://github.com/vwndein1107/sun-devil-safepath.git
+cd desktop/sun-devil-safepath
+
+# Install dependencies
+npm install
+
+# Create .env file with Firebase credentials
+# (see .env.example)
+
+# Run development server
+npm run dev
+```
