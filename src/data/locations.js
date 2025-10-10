@@ -23,6 +23,7 @@ export const campusLocations = [
     hasSecurityDesk: true,
     photoFilename: "memorial union entrance.jpg",
     notes: "Very safe area, always busy, well-lit, security desk inside",
+    nearbyCallBox: true,
   },
   {
     id: 2,
@@ -45,6 +46,7 @@ export const campusLocations = [
     hasSecurityDesk: true,
     photoFilename: "hayden library front.jpg",
     notes: "Very busy, lots of students, well lit entrance",
+    nearbyCallBox: true,
   },
   {
     id: 3,
@@ -68,6 +70,7 @@ export const campusLocations = [
     hasSecurityDesk: false,
     photoFilename: "byeng_computing_commons.jpg",
     notes: "Engineering building with computer labs",
+    nearbyCallBox: true,
   },
   {
     id: 4,
@@ -91,6 +94,7 @@ export const campusLocations = [
     hasSecurityDesk: false,
     photoFilename: "old_main_building.jpg",
     notes: "Historic building, administrative offices",
+    nearbyCallBox: true,
   },
   {
     id: 5,
@@ -114,6 +118,7 @@ export const campusLocations = [
     hasSecurityDesk: true,
     photoFilename: "sun_bookstore_front.jpg",
     notes: "Located inside Memorial Union",
+    nearbyCallBox: true,
   },
   {
     id: 6,
@@ -137,6 +142,7 @@ export const campusLocations = [
     hasSecurityDesk: true,
     photoFilename: "barrett_dining_hall.jpg",
     notes: "Honors college residential area",
+    nearbyCallBox: true,
   },
   {
     id: 7,
@@ -159,6 +165,7 @@ export const campusLocations = [
     hasSecurityDesk: true,
     photoFilename: "manzanita_hall_courtyard.jpg",
     notes: "Traditional dormitory with courtyard",
+    nearbyCallBox: true,
   },
   {
     id: 8,
@@ -181,6 +188,7 @@ export const campusLocations = [
     hasSecurityDesk: true,
     photoFilename: "tooker_house_entrance.jpg",
     notes: "Engineering student dormitory",
+    nearbyCallBox: true,
   },
   {
     id: 9,
@@ -204,6 +212,7 @@ export const campusLocations = [
     hasSecurityDesk: true,
     photoFilename: "vista_del_sol_pool.jpg",
     notes: "Apartment-style housing with pool",
+    nearbyCallBox: true,
   },
   {
     id: 10,
@@ -227,6 +236,7 @@ export const campusLocations = [
     hasSecurityDesk: false,
     photoFilename: "south_loop_path.jpg",
     notes: "Major pedestrian and bike path",
+    nearbyCallBox: false,
   },
   {
     id: 11,
@@ -250,6 +260,7 @@ export const campusLocations = [
     hasSecurityDesk: true,
     photoFilename: "sdfc_weight_room.jpg",
     notes: "Campus gym and fitness center",
+    nearbyCallBox: true,
   },
   {
     id: 12,
@@ -273,6 +284,7 @@ export const campusLocations = [
     hasSecurityDesk: true,
     photoFilename: "gammage_auditorium.jpg",
     notes: "Frank Lloyd Wright designed auditorium",
+    nearbyCallBox: true,
   },
   {
     id: 13,
@@ -296,6 +308,7 @@ export const campusLocations = [
     hasSecurityDesk: false,
     photoFilename: "mill_ave_night.jpg",
     notes: "Commercial area with restaurants and shops",
+    nearbyCallBox: true,
   },
   {
     id: 14,
@@ -319,6 +332,7 @@ export const campusLocations = [
     hasSecurityDesk: true,
     photoFilename: "tempe_transit_center.jpg",
     notes: "Main transit hub for light rail and buses",
+    nearbyCallBox: true,
   },
   {
     id: 15,
@@ -342,6 +356,7 @@ export const campusLocations = [
     hasSecurityDesk: true,
     photoFilename: "desert_financial_arena.jpg",
     notes: "Indoor sports arena",
+    nearbyCallBox: true,
   },
   {
     id: 16,
@@ -365,6 +380,7 @@ export const campusLocations = [
     hasSecurityDesk: true,
     photoFilename: "sun_devil_stadium.jpg",
     notes: "Football stadium built into mountainside",
+    nearbyCallBox: true,
   },
   {
     id: 17,
@@ -388,6 +404,7 @@ export const campusLocations = [
     hasSecurityDesk: false,
     photoFilename: "parking_structure_1.jpg",
     notes: "Large parking structure near stadiums",
+    nearbyCallBox: true,
   },
   {
     id: 18,
@@ -411,6 +428,7 @@ export const campusLocations = [
     hasSecurityDesk: true,
     photoFilename: "wells_fargo_arena.jpg",
     notes: "Multi-purpose arena for hockey and wrestling",
+    nearbyCallBox: true,
   },
   {
     id: 19,
@@ -434,6 +452,7 @@ export const campusLocations = [
     hasSecurityDesk: false,
     photoFilename: "coor_hall_lobby.jpg",
     notes: "Classroom building for liberal arts and sciences",
+    nearbyCallBox: true,
   },
   {
     id: 20,
@@ -457,6 +476,7 @@ export const campusLocations = [
     hasSecurityDesk: true,
     photoFilename: "noble_library_entrance.jpg",
     notes: "Science and engineering library with quiet study areas",
+    nearbyCallBox: true,
   },
   {
     id: 21,
@@ -480,6 +500,7 @@ export const campusLocations = [
     hasSecurityDesk: true,
     photoFilename: "student_services_bldg.jpg",
     notes: "Administrative building for student services",
+    nearbyCallBox: true,
   },
 ];
 
@@ -510,6 +531,10 @@ export const campusRoutes = [
     sidewalkQuality: "excellent",
     darkSpots: [],
     shortcuts: [],
+    streetlightCount: 15,
+    emergencyCallBoxes: 3,
+    recommendedTime: "day and night",
+    alternativeRoute: "None needed - main campus path",
     notes:
       "West on Orange St, cross Palm Walk. Extremely high foot traffic day and evening. Path is well-lit with wide, excellent sidewalks. Constant security patrols.",
     photoFilename: "route_dorms_central_001.jpg",
@@ -540,6 +565,10 @@ export const campusRoutes = [
     sidewalkQuality: "excellent",
     darkSpots: [],
     shortcuts: [],
+    streetlightCount: 12,
+    emergencyCallBoxes: 2,
+    recommendedTime: "day and early evening",
+    alternativeRoute: "Use Palm Walk for better lighting",
     notes:
       "East through the Hayden Lawn, past the 'ASU' seal, and north to BYENG. Busy with students between classes. Sidewalks are in perfect condition.",
     photoFilename: "route_library_engineering_001.jpg",
@@ -570,6 +599,10 @@ export const campusRoutes = [
     sidewalkQuality: "good",
     darkSpots: [],
     shortcuts: [],
+    streetlightCount: 18,
+    emergencyCallBoxes: 4,
+    recommendedTime: "day and night",
+    alternativeRoute: "None needed - main residential path",
     notes:
       "North on Normal Ave, then east on University Dr, turning into the residential quads. High foot traffic, especially in the late afternoon/evening.",
     photoFilename: "route_fitness_dorms_001.jpg",
@@ -598,8 +631,18 @@ export const campusRoutes = [
       night: 3,
     },
     sidewalkQuality: "good",
-    darkSpots: ["Ash Ave section"],
+    darkSpots: [
+      {
+        location: "Ash Ave section",
+        coordinates: [33.422, -111.942],
+        description: "200ft section with limited streetlights",
+      },
+    ],
     shortcuts: [],
+    streetlightCount: 8,
+    emergencyCallBoxes: 1,
+    recommendedTime: "day and early evening",
+    alternativeRoute: "Use Mill Ave for better lighting and more foot traffic",
     notes:
       "South on Ash Ave, then east on University Dr. Steady flow of people. Sidewalk quality is good. The stretch on University Dr is fine, but the Ash Ave section could be better lit.",
     photoFilename: "route_lightrail_campus_001.jpg",
@@ -630,6 +673,10 @@ export const campusRoutes = [
     sidewalkQuality: "excellent",
     darkSpots: [],
     shortcuts: [],
+    streetlightCount: 20,
+    emergencyCallBoxes: 3,
+    recommendedTime: "day and night",
+    alternativeRoute: "None needed - main commercial corridor",
     notes:
       "Directly east on University Dr. Extremely high foot traffic, day and night. Sidewalks are excellent and very wide. Well-lit by streetlights and building lights.",
     photoFilename: "route_mill_campus_001.jpg",
@@ -638,7 +685,7 @@ export const campusRoutes = [
     id: 6,
     name: "Stadium Parking to Class",
     startPoint: "Parking Structure 1",
-    endPoint: "Coor Hall",
+    endPoint: "Coer Hall",
     distance: "0.7 miles",
     estimatedTime: "14 minutes",
     coordinates: [
@@ -658,8 +705,18 @@ export const campusRoutes = [
       night: 3,
     },
     sidewalkQuality: "good",
-    darkSpots: ["Veterans Way section"],
+    darkSpots: [
+      {
+        location: "Veterans Way section",
+        coordinates: [33.423, -111.933],
+        description: "300ft section with sparse lighting",
+      },
+    ],
     shortcuts: [],
+    streetlightCount: 10,
+    emergencyCallBoxes: 2,
+    recommendedTime: "day only",
+    alternativeRoute: "Use Packard Drive for better lighting",
     notes:
       "South on Veterans Way/6th St, cross University Dr. Moderate traffic before/after events, lighter at other times. Sidewalks are good but very wide open areas.",
     photoFilename: "route_stadium_class_001.jpg",
@@ -688,13 +745,23 @@ export const campusRoutes = [
       night: 3,
     },
     sidewalkQuality: "fair",
-    darkSpots: ["Grassy field area"],
+    darkSpots: [
+      {
+        location: "Grassy field area",
+        coordinates: [33.4165, -111.933],
+        description: "Unpaved section with uneven lighting",
+      },
+    ],
     shortcuts: [
       {
         description: "Diagonal path across grassy intramural fields",
         saveTime: "2-3 minutes",
       },
     ],
+    streetlightCount: 6,
+    emergencyCallBoxes: 1,
+    recommendedTime: "day only",
+    alternativeRoute: "Use campus roads for better lighting",
     notes:
       "Diagonal path across the grassy intramural fields. A popular shortcut. Foot traffic is moderate. The path is unpaved but well-worn. Lighting is uneven across the field.",
     photoFilename: "route_noble_mu_shortcut_001.jpg",
@@ -723,8 +790,18 @@ export const campusRoutes = [
       night: 3,
     },
     sidewalkQuality: "good",
-    darkSpots: ["Rural Rd section"],
+    darkSpots: [
+      {
+        location: "Rural Rd section",
+        coordinates: [33.42, -111.932],
+        description: "400ft section with limited sidewalk lighting",
+      },
+    ],
     shortcuts: [],
+    streetlightCount: 12,
+    emergencyCallBoxes: 2,
+    recommendedTime: "day and early evening",
+    alternativeRoute: "Use Orange Street for better lighting",
     notes:
       "South on Rural Rd, west on University Dr. This is a major commute for off-campus students. Foot traffic is moderate. The sidewalk on Rural Rd could be better lit.",
     photoFilename: "route_vista_campus_001.jpg",
@@ -755,6 +832,10 @@ export const campusRoutes = [
     sidewalkQuality: "excellent",
     darkSpots: [],
     shortcuts: [],
+    streetlightCount: 15,
+    emergencyCallBoxes: 3,
+    recommendedTime: "day and night",
+    alternativeRoute: "None needed - central campus path",
     notes:
       "West through the central campus mall. High foot traffic on a beautiful, paved path through the heart of campus. Excellent lighting, constant student presence.",
     photoFilename: "route_engineering_bookstore_001.jpg",
@@ -783,15 +864,158 @@ export const campusRoutes = [
       night: 2,
     },
     sidewalkQuality: "good",
-    darkSpots: ["Mill Ave commercial section"],
+    darkSpots: [
+      {
+        location: "Mill Ave commercial section",
+        coordinates: [33.423, -111.942],
+        description: "Mixed lighting in commercial district",
+      },
+    ],
     shortcuts: [],
+    streetlightCount: 9,
+    emergencyCallBoxes: 2,
+    recommendedTime: "day only",
+    alternativeRoute: "Use University Drive to Ash Ave",
     notes:
       "North on Mill Ave, then west on 5th St. Lower foot traffic outside of event times. The route moves from campus into a more commercial/light industrial area with variable lighting.",
     photoFilename: "route_gammage_lightrail_001.jpg",
   },
 ];
 
+export const emergencyResources = [
+  {
+    id: 1,
+    type: "police_station",
+    name: "ASU Police Department - Tempe Campus",
+    coordinates: [33.4238, -111.9287],
+    phone: "480-965-3456",
+    emergency: "911 or 480-965-3456",
+    hours: "24/7",
+    services: [
+      "Emergency response",
+      "safety escorts",
+      "report filing",
+      "lost & found",
+      "vehicle battery jump",
+    ],
+    working: true,
+    lastChecked: "2025-10-09",
+    photoFilename: "asu_police_dept.jpg",
+    notes:
+      "Main station. Located next to Parking Structure 1. Multiple marked patrol cars parked outside.",
+  },
+  {
+    id: 2,
+    type: "security_desk",
+    name: "Memorial Union Security Desk",
+    coordinates: [33.4176, -111.9342],
+    location: "Memorial Union, first floor, main central information desk",
+    hours: "7:00 AM - 11:00 PM",
+    services: [
+      "Campus information",
+      "emergency contact",
+      "building security",
+      "first aid",
+    ],
+    working: true,
+    lastChecked: "2025-10-09",
+    photoFilename: "mu_security_desk.jpg",
+    notes: "Confirmed with staff that they handle security calls",
+  },
+  {
+    id: 3,
+    type: "call_box",
+    name: "Emergency Call Box - Near BYENG",
+    coordinates: [33.4167, -111.932],
+    working: true,
+    lastChecked: "2025-10-09",
+  },
+  {
+    id: 4,
+    type: "call_box",
+    name: "Emergency Call Box - Palm Walk",
+    coordinates: [33.4185, -111.9332],
+    working: true,
+    lastChecked: "2025-10-09",
+  },
+];
+
+export const safeZones = [
+  {
+    id: 1,
+    name: "Memorial Union West Patio",
+    location: "West entrance of the Memorial Union, overlooking the lawn",
+    coordinates: [33.4178, -111.9349],
+    features: [
+      "Excellent overhead string lighting and building-mounted lights",
+      "Extremely high foot traffic from students going to/from the food court",
+      "At least 3 security cameras visible on building eaves",
+      "Memorial Union security desk is < 30 seconds away inside",
+      "Completely open plaza with multiple seating areas and exit paths",
+    ],
+    hours: "6:00 AM - 2:00 AM",
+    whySafe:
+      "The busiest and most central hub on campus. Impossible to be isolated here",
+    safetyRating: 5,
+    photoFilename: "safezone_mu_patio.jpg",
+  },
+  {
+    id: 2,
+    name: "Hayden Library Main Entrance",
+    location: "South side of Hayden Library, facing Cady Mall",
+    coordinates: [33.4194, -111.9351],
+    features: [
+      "Very bright, focused lighting on the entrance ramp and doors",
+      "Large glass walls provide visibility directly into the busy lobby",
+      "Security desk is immediately inside the main doors",
+      "Constant flow of people entering/exiting, especially in the evening",
+    ],
+    hours: "Library hours (often until Midnight or 24hrs during finals)",
+    whySafe:
+      "Highly visible, always has people, direct access to security staff",
+    safetyRating: 5,
+    photoFilename: "safezone_hayden_entrance.jpg",
+  },
+  {
+    id: 3,
+    name: "Palm Walk & Cady Mall Crossroads",
+    location: "The central intersection of Palm Walk and Cady Mall",
+    coordinates: [33.4185, -111.9332],
+    features: [
+      "Multiple high-intensity, stadium-style light poles illuminating the entire area",
+      "The highest pedestrian traffic intersection on campus",
+      "Open 360-degree visibility",
+      "Benches and seating available to wait",
+      '"Blue Light" emergency phone visible nearby',
+    ],
+    hours: "24/7 (Outdoor area)",
+    whySafe:
+      "You are guaranteed to be seen by dozens of people here at any time of day or night",
+    safetyRating: 4,
+    photoFilename: "safezone_palm_cady.jpg",
+  },
+  {
+    id: 4,
+    name: "SDPV Main Entrance",
+    location: "Main south-facing entrance to the Student Pavilion",
+    coordinates: [33.415, -111.9322],
+    features: [
+      "New, bright LED lighting covering the entrance plaza",
+      "Large, automated glass doors with clear visibility inside",
+      "Building has a dedicated security desk and is a late-night study spot",
+      "High traffic due to events and adjacent residence halls",
+    ],
+    hours: "Building open 7:00 AM - Midnight",
+    whySafe:
+      "Modern, well-lit, and staffed. A key resource for students in the residential part of campus",
+    safetyRating: 4,
+    photoFilename: "safezone_sdpv_entrance.jpg",
+  },
+];
+
 export default {
   campusLocations,
   campusRoutes,
+  emergencyResources,
+  safeZones,
 };
